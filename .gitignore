@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+.venv/
+
+# API keys and environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Vector database
+db/
+
+# IDE files
+.vscode/
+.idea/
