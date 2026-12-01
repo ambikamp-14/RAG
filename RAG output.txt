@@ -1,0 +1,258 @@
+(venv) PS C:\Users\ambik\OneDrive\RAG> python ingestion_pipeline.py
+C:\Users\ambik\OneDrive\RAG\ingestion_pipeline.py:2: DeprecationWarning: `langchain-community` is being sunset and is no longer actively maintained. See https://github.com/langchain-ai/langchain-community/issues/674 for details and migration guidance toward standalone integration packages.
+  from langchain_community.document_loaders import TextLoader, DirectoryLoader
+main function
+
+(venv) PS C:\Users\ambik\OneDrive\RAG> python ingestion_pipeline.py
+C:\Users\ambik\OneDrive\RAG\ingestion_pipeline.py:3: DeprecationWarning: `langchain-community` is being sunset and is no longer actively maintained. See https://github.com/langchain-ai/langchain-community/issues/674 for details and migration guidance toward standalone integration packages.
+  from langchain_community.document_loaders import TextLoader, DirectoryLoader
+main function
+Loading documents from docs...
+
+Document 1:
+  Source: docs\Google.txt
+  Content length: 232201 characters
+  Content preview: Google
+Google LLC (/ˈɡuːɡəl/ ⓘ , GOO-gəl) is an Google LLC
+American multinational corporation and t...
+  metadata: {'source': 'docs\\Google.txt'}
+
+Document 2:
+  Source: docs\Microsoft.txt
+  Content length: 201014 characters
+  Content preview: Microsoft
+Microsoft Corporation is an American multinational Microsoft Corporation
+corporation and ...
+  metadata: {'source': 'docs\\Microsoft.txt'}
+Splitting documents into chunks...
+Created a chunk of size 1055, which is longer than the specified 1000
+Created a chunk of size 1436, which is longer than the specified 1000
+Created a chunk of size 1039, which is longer than the specified 1000
+Created a chunk of size 1078, which is longer than the specified 1000
+Created a chunk of size 1043, which is longer than the specified 1000
+Created a chunk of size 1019, which is longer than the specified 1000
+Created a chunk of size 1068, which is longer than the specified 1000
+Created a chunk of size 1211, which is longer than the specified 1000
+Created a chunk of size 1450, which is longer than the specified 1000
+Created a chunk of size 1762, which is longer than the specified 1000
+Created a chunk of size 1038, which is longer than the specified 1000
+Created a chunk of size 1120, which is longer than the specified 1000
+Created a chunk of size 1076, which is longer than the specified 1000
+Created a chunk of size 1090, which is longer than the specified 1000
+Created a chunk of size 1029, which is longer than the specified 1000
+Created a chunk of size 1206, which is longer than the specified 1000
+Created a chunk of size 1055, which is longer than the specified 1000
+Created a chunk of size 1082, which is longer than the specified 1000
+Created a chunk of size 1027, which is longer than the specified 1000
+Created a chunk of size 1187, which is longer than the specified 1000
+Created a chunk of size 1518, which is longer than the specified 1000
+Created a chunk of size 1603, which is longer than the specified 1000
+
+--- Chunk 1 ---
+Source: docs\Google.txt
+Length: 600 characters
+Content:
+Google
+Google LLC (/ˈɡuːɡəl/ ⓘ , GOO-gəl) is an Google LLC
+American multinational corporation and technology
+company focusing on online advertising, search engine
+technology, cloud computing, computer software,
+quantum computing, e-commerce, consumer
+electronics, and artificial intelligence (AI).[9] It has
+been referred to as "the most powerful company in the The Google logo used since 2015
+world" by the BBC[10] and is one of the world's most
+valuable brands.[11][12][13] Google's parent company,
+Alphabet Inc., is one of the five Big Tech companies
+alongside Amazon, Apple, Meta, and Microsoft.
+--------------------------------------------------
+
+--- Chunk 2 ---
+Source: docs\Google.txt
+Length: 867 characters
+Content:
+Google was founded on September 4, 1998, by
+American computer scientists Larry Page and Sergey
+Brin. Together, they own about 14% of its publicly
+listed shares and control 56% of its stockholder voting
+power through super-voting stock. The company went
+public via an initial public offering (IPO) in 2004. In Google's headquarters, the Googleplex
+2015, Google was reorganized as a wholly owned
+subsidiary of Alphabet Inc. Google is Alphabet's Formerly Google Inc. (1998–2017)
+
+largest subsidiary and is a holding company for Company type Subsidiary
+Alphabet's internet properties and interests. Sundar Traded as Nasdaq: GOOGL
+Pichai was appointed CEO of Google on October 24, Nasdaq: GOOG
+2015, replacing Larry Page, who became the CEO of
+
+Industry
+Alphabet. On December 3, 2019, Pichai also became Internet
+
+the CEO of Alphabet.[14] Cloud computing
+Computer software
+--------------------------------------------------
+
+--- Chunk 3 ---
+Source: docs\Google.txt
+Length: 977 characters
+Content:
+After the success of its original service, Google Search Computer hardware
+(often known simply as "Google"), the company has Artificial intelligence
+rapidly grown to offer a multitude of products and Advertising
+services. These products address a wide range of use Founded September 4, 1998[a] in
+cases, including email (Gmail), navigation and Menlo Park, California,
+mapping (Waze, Maps, and Earth), cloud computing United States
+(Cloud), web navigation (Chrome), video sharing Founders Larry Page
+(YouTube), productivity (Workspace), operating
+
+Sergey Brin
+systems (Android and ChromeOS), cloud storage
+(Drive), language translation (Translate), photo storage Headquarters Googleplex, Mountain View,
+
+(Photos), videotelephony (Meet), smart home (Nest), California, U.S.
+
+smartphones (Pixel), wearable technology (Pixel Area served Worldwide
+
+Watch and Fitbit), music streaming (YouTube Music), Key people Sundar Pichai (CEO)
+video on demand (YouTube TV), AI (Google Assistant
+--------------------------------------------------
+
+--- Chunk 4 ---
+Source: docs\Google.txt
+Length: 675 characters
+Content:
+and Gemini), machine learning APIs (TensorFlow), AI Ruth Porat (President and
+chips (TPU), and more. Many of these products and CIO)
+services are dominant in their respective industries, as Anat Ashkenazi (CFO)
+is Google Search. Discontinued Google products Thomas Kurian (CEO of
+include gaming (Stadia),[15] Glass, Google+, Reader, Google Cloud)
+Play Music, Nexus, Hangouts, and Inbox by Products Google Search
+Gmail.[16][17] Google's other ventures outside of Android
+internet services and consumer electronics include Nest
+quantum computing (Sycamore), self-driving cars
+
+Pixel
+(Waymo), smart cities (Sidewalk Labs), and
+transformer models (Google DeepMind).[18] Workspace
+--------------------------------------------------
+
+--- Chunk 5 ---
+Source: docs\Google.txt
+Length: 970 characters
+Content:
+Fitbit
+Google Search and YouTube are the two most-visited Waze
+websites worldwide, followed by Facebook and YouTube
+Twitter (now known as X). Google is also the largest Gemini
+search engine, mapping and navigation application, Full list
+email provider, office suite, online video platform, Number of 53,861 (2012) 
+photo and cloud storage provider, mobile operating employees
+system, web browser, machine learning framework, Parent Alphabet Inc.
+and AI virtual assistant provider in the world as
+measured by market share.[19] On the list of most Subsidiaries Adscape
+
+valuable brands, Google is ranked second by Forbes as Cameyo
+
+of January 2022[20] and fourth by Interbrand as of Charleston Road Registry
+February 2022.[21] The company has received DeepMind
+significant criticism involving issues such as privacy Endoxon
+concerns, tax avoidance, censorship, search neutrality, FeedBurner
+antitrust, and abuse of its monopoly position.[22]
+
+ImageAmerica
+Kaltix
+Nest Labs
+--------------------------------------------------
+
+... and 1325 more chunks
+
+
+model.safetensors: downloading bytes: ████████████████████████████████████████████| 85.0MB, 1.32MB/s  
+model.safetensors: reconstructing file: 100%|████████████████████████████| 90.9MB / 90.9MB, 6.29MB/s  
+Loading weights: 100%|████████████████████████████████████████████| 103/103 [00:00<00:00, 1050.06it/s]
+tokenizer_config.json: 100%|██████████████████████████████████████████| 350/350 [00:00<00:00, 654kB/s]
+vocab.txt: 100%|███████████████████████████████████████████████████| 232k/232k [00:00<00:00, 2.12MB/s]
+tokenizer.json: 100%|██████████████████████████████████████████████| 466k/466k [00:00<00:00, 1.25MB/s]
+special_tokens_map.json: 100%|████████████████████████████████████████| 112/112 [00:00<00:00, 330kB/s]
+config.json: 100%|████████████████████████████████████████████████████| 190/190 [00:00<00:00, 341kB/s]
+Vector store created successfully!
+
+
+
+
+
+(venv) PS C:\Users\ambik\OneDrive\RAG> python retrieval_pipeline.py
+Loading weights: 100%|█████████████████████████████████████████████| 103/103 [00:00<00:00, 733.59it/s]
+User Query: How much did Microsoft pay to acquire GitHub?
+--- Context ---
+
+Document 1:
+117. "Microsoft's 2018, part 1: Open source, wobbly Windows and everyone's going to the cloud"
+(https://www.theregister.co.uk/2018/12/25/microsoft_year_in_review_2018/). The Register.
+Archived (https://web.archive.org/web/20190103060059/https://www.theregister.co.uk/2018/
+12/25/microsoft_year_in_review_2018/) from the original on January 3, 2019. Retrieved
+January 3, 2019.
+
+118. "Microsoft to acquire GitHub for $7.5 billion" (https://news.microsoft.com/2018/06/04/microso
+ft-to-acquire-github-for-7-5-billion/). Microsoft. June 4, 2018. Archived (https://web.archive.or
+g/web/20180604142244/https://news.microsoft.com/2018/06/04/microsoft-to-acquire-github-
+for-7-5-billion/) from the original on June 4, 2018.
+Metadata: {'source': 'docs\\Microsoft.txt'}
+
+Document 2:
+119. "Microsoft completes GitHub acquisition" (https://web.archive.org/web/20190112212059/http
+s://www.msn.com/en-us/news/technology/microsoft-completes-github-acquisition/ar-BBOVV
+OT). www.msn.com. Archived from the original (https://www.msn.com/en-us/news/technolog
+y/microsoft-completes-github-acquisition/ar-BBOVVOT) on January 12, 2019. Retrieved
+April 10, 2019.
+
+120. Hackett, Robert (August 21, 2018). "Microsoft Offers Free Cybersecurity Tools to Political
+Candidates—But You've Got to Be a Microsoft Customer" (http://fortune.com/2018/08/21/mi
+crosoft-free-cybersecurity-tools-midterm-election-facebook-google/). Archived (https://web.ar
+chive.org/web/20180822112819/http://fortune.com/2018/08/21/microsoft-free-cybersecurity-t
+ools-midterm-election-facebook-google/) from the original on August 22, 2018. Retrieved
+August 24, 2018.
+Metadata: {'source': 'docs\\Microsoft.txt'}
+
+Document 3:
+In April 2018, Microsoft released the source code for Windows File Manager under the MIT License to
+celebrate the program's 20th anniversary. In April the company further expressed willingness to embrace
+open source initiatives by announcing Azure Sphere as its own derivative of the Linux operating
+system.[117] In May 2018, Microsoft partnered with 17 American intelligence agencies to develop cloud
+computing products. The project is dubbed "Azure Government" and has ties to the Joint Enterprise
+Defense Infrastructure (JEDI) surveillance program.[117] On June 4, 2018, Microsoft officially announced
+the acquisition of GitHub for $7.5 billion, a deal that closed on October 26, 2018.[118][119] On July 10,
+2018, Microsoft revealed the Surface Go platform to the public. Later in the month, it converted
+Microsoft Teams to gratis.[117] In August 2018, Microsoft released two projects called Microsoft
+AccountGuard and Defending Democracy. It also unveiled Snapdragon 850 compatibility for Windows
+10 on the ARM architecture.[120][121][117]
+Metadata: {'source': 'docs\\Microsoft.txt'}
+
+Document 4:
+220. "FY23 Q4 - Press Releases - Investor Relations - Microsoft" (https://www.microsoft.com/en-
+us/investor/earnings/fy-2023-q4/press-release-webcast). www.microsoft.com. Retrieved
+July 25, 2023.
+
+221. "Microsoft Investor Relations—Annual Reports" (https://www.microsoft.com/en-us/Investor/a
+nnual-reports.aspx). www.microsoft.com. Archived (https://web.archive.org/web/2018110714
+5159/https://www.microsoft.com/en-us/Investor/annual-reports.aspx) from the original on
+November 7, 2018. Retrieved November 7, 2018.
+
+222. "Microsoft wins $480M military contract to outfit soldiers with HoloLens AR tech" (https://tech
+crunch.com/2018/11/28/microsoft-wins-480m-military-contract-to-outfit-soldiers-with-hololen
+s-ar-tech/). TechCrunch. Archived (https://web.archive.org/web/20181129072828/https://tec
+hcrunch.com/2018/11/28/microsoft-wins-480m-military-contract-to-outfit-soldiers-with-holole
+ns-ar-tech/) from the original on November 29, 2018. Retrieved November 29, 2018.
+Metadata: {'source': 'docs\\Microsoft.txt'}
+
+Document 5:
+In June 2016, Microsoft announced a project named Microsoft Azure Information Protection. It aims to
+help enterprises protect their data as it moves between servers and devices.[112] In November 2016,
+Microsoft joined the Linux Foundation as a Platinum member during Microsoft's Connect(); developer
+event in New York.[113] The cost of each Platinum membership is US$500,000 per year.[114] Some
+analysts deemed this unthinkable ten years prior, however, as in 2001 then-CEO Steve Ballmer called
+Linux "cancer".[115] Microsoft planned to launch a preview of Intune for Education "in the coming
+weeks", with general availability scheduled for spring 2017, priced at $30 per device, or through volume
+licensing agreements.[116]
+Metadata: {'source': 'docs\\Microsoft.txt'}
+
+
